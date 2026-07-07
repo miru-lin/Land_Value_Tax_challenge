@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-spin-slow: spin 10s linear infinite;
+}
+
+/* 自訂淡入淡出及粒子動畫 */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes shakeHeavy {
+  0%, 100% { transform: translate(0, 0); }
+  10%, 30%, 50%, 70%, 90% { transform: translate(-8px, 6px); }
+  20%, 40%, 60%, 80% { transform: translate(8px, -6px); }
+}
+
+@keyframes shakeLight {
+  0%, 100% { transform: translate(0, 0); }
+  10%, 30%, 50%, 70%, 90% { transform: translate(-3px, 2px); }
+  20%, 40%, 60%, 80% { transform: translate(3px, -2px); }
+}
+
+@keyframes stringWiggle {
+  0%, 100% { transform: translateX(-50%) rotate(-6deg); }
+  50% { transform: translateX(-50%) rotate(6deg); }
+}
+
+@keyframes balloonBob {
+  0%, 100% { transform: translate(-50%, -50%) rotate(-3deg); }
+  50% { transform: translate(-50%, -50%) rotate(3deg); }
+}
+
+.animate-shake-heavy {
+  animation: shakeHeavy 0.35s ease-in-out;
+}
+
+.animate-shake-light {
+  animation: shakeLight 0.25s ease-in-out;
+}
+
+.animate-string-wiggle {
+  animation: stringWiggle 3.2s ease-in-out infinite alternate;
+}
+
+.animate-balloon-bob {
+  animation: balloonBob 2s ease-in-out infinite alternate;
+}
+
+body {
+  background-color: #ecfeff; /* Cyan 50 */
+  overflow: hidden;
+}
+
+/* 滾動條樣式優化 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

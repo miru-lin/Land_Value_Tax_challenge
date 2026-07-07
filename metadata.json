@@ -1,0 +1,6 @@
+{
+  "name": "手速大考驗！你能幫地主拿到千分之二的優惠稅率嗎？",
+  "description": "這是一款考驗手速與租稅常識的切水果風遊戲。快來幫地主在 9/22 截止日前，切掉所有自用住宅優惠稅率物件，避開出租、營業與逾期陷阱，順利取得千分之二的黃金優惠稅率吧！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
