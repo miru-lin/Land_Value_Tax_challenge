@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Land Value Tax Challenge
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/12cfde40-2307-42e4-9f24-ce8ecb74328b
+This project is a Vite + React app that can be deployed to GitHub Pages using GitHub Actions.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Start the development server:
    `npm run dev`
+3. Build for production:
+   `npm run build`
+
+## Deploy to GitHub Pages
+
+1. Push this repository to GitHub.
+2. In the repository settings, enable GitHub Pages and select the GitHub Actions source.
+3. The workflow in `.github/workflows/deploy.yml` will build and publish the site automatically on every push to the `main` branch.
+
+The deployed site will be available at:
+`https://<your-github-username>.github.io/Land_Value_Tax_challenge/`
